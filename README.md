@@ -6,7 +6,7 @@ My interests include analyzing technical systems, investigating vulnerabilities,
 
 **Featured Projects**
 - [Schoolio](https://github.com/ctrl-peace/Schoolio) | AI-powered academic planner
-  👩🏽‍💻 My Contributions
+  - 👩🏽‍💻 My Contributions
   Originally developed at HopHacks 2025, Schoolio was independently extended afterward.
   
   My contributions included:
